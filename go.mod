@@ -7,7 +7,7 @@ require (
 	github.com/etherlabsio/healthcheck/v2 v2.0.0
 	github.com/go-ldap/ldap/v3 v3.4.14
 	github.com/gorilla/mux v1.8.1
-	github.com/lestrrat-go/jwx v1.2.31
+	github.com/lestrrat-go/jwx/v4 v4.5.0
 	github.com/lestrrat-go/jwx/v4 v4.5.0
 	github.com/mattn/go-isatty v0.0.24
 	github.com/rs/zerolog v1.35.1
