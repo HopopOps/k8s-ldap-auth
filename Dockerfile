@@ -1,11 +1,12 @@
 FROM golang:1.27.1-alpine AS build
+
 # TODO: dynamically get this value
-ENV GOVERSION=1.21.4
+ENV GOVERSION=1.27.1
 
 WORKDIR /usr/src
 RUN apk add --no-cache \
-    gcc=12.2.1_git20220924-r10 \
-    build-base=0.5-r3
+    gcc=15.2.0-r5 \
+    build-base=0.5-r4
 
 ARG PKG
 ARG APPNAME
