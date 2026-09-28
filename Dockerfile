@@ -5,7 +5,6 @@ ENV GOVERSION=1.27.1
 
 WORKDIR /usr/src
 RUN apk add --no-cache \
-    gcc=15.2.0-r5 \
     build-base=0.5-r4
 
 ARG PKG
