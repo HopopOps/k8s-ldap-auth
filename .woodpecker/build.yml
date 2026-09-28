@@ -44,7 +44,7 @@ steps:
       event: tag
 
   - name: build:package:branch
-    image: code.hopopops.com/woodpecker-plugins/buildkit-build:1.0.8
+    image: code.hopopops.com/woodpecker-plugins/buildkit-build:1.0.9
     settings:
       build:
         destinations:
