@@ -8,11 +8,9 @@ require (
 	github.com/go-ldap/ldap/v3 v3.4.14
 	github.com/gorilla/mux v1.8.1
 	github.com/lestrrat-go/jwx v1.2.31
-	github.com/lestrrat-go/jwx/v4 v4.5.0
 	github.com/mattn/go-isatty v0.0.24
 	github.com/rs/zerolog v1.35.1
 	github.com/urfave/cli/v2 v2.27.7
-	github.com/urfave/cli/v3 v3.13.0
 	github.com/zalando/go-keyring v0.2.8
 	golang.org/x/term v0.46.0
 	k8s.io/api v0.37.1
@@ -42,6 +40,7 @@ require (
 	github.com/modern-go/reflect2 v1.0.3-0.20250322232337-35a7c28c31ee // indirect
 	github.com/pkg/errors v0.9.1 // indirect
 	github.com/russross/blackfriday/v2 v2.1.0 // indirect
+	github.com/stretchr/testify v1.12.1 // indirect
 	github.com/x448/float16 v0.8.4 // indirect
 	github.com/xrash/smetrics v0.0.0-20240521201337-686a1a2994c1 // indirect
 	go.yaml.in/yaml/v2 v2.4.4 // indirect
