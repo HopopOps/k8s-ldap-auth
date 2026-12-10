@@ -5,6 +5,9 @@
 [![Go Report Card](https://goreportcard.com/badge/github.com/hopopops/k8s-ldap-auth?style=for-the-badge)](https://goreportcard.com/report/github.com/hopopops/k8s-ldap-auth)
 [![Artifact Hub](https://img.shields.io/endpoint?style=for-the-badge&url=https://artifacthub.io/badge/repository/hopopops)](https://artifacthub.io/packages/search?repo=hopopops)
 
+> Canonical repository: [code.hopopops.com/kubernetes/k8d-ldap-auth](https://code.hopopops.com/kubernetes/k8s-ldap-auth).
+> The GitHub repository is a read-only mirror; issues and pull requests opened there are not watched.
+
 A webhook token authentication plugin implementation backed by LDAP.
 
 - [What](#what)
